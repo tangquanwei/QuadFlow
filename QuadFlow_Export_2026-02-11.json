@@ -1,0 +1,77 @@
+{
+  "app": "QuadFlow",
+  "version": "1.0.0",
+  "exportedAt": "2026-02-11T05:40:12.802Z",
+  "data": {
+    "tasks": [
+      {
+        "id": "Y1PfkXeGKHjk-6ykqGOF9",
+        "title": "发放时",
+        "description": "",
+        "quadrant": "Q1",
+        "status": "todo",
+        "priority": "high",
+        "tags": [],
+        "dueDate": "2026-02-10",
+        "subtasks": [
+          {
+            "id": "QiwJVqJgDcfX6RC9KsaCy",
+            "title": "发顺丰",
+            "completed": true,
+            "createdAt": "2026-02-11T05:34:57.847Z"
+          }
+        ],
+        "order": 0,
+        "deletedAt": null,
+        "createdAt": "2026-02-11T05:31:37.880Z",
+        "updatedAt": "2026-02-11T05:35:01.327Z",
+        "completedAt": "2026-02-11T05:33:21.404Z"
+      }
+    ],
+    "trashedTasks": [
+      {
+        "id": "eYbvNrE5_tQmX_xTrIhyP",
+        "title": "发的吗",
+        "description": "但是v",
+        "quadrant": "Q2",
+        "status": "done",
+        "priority": "medium",
+        "tags": [
+          "ta"
+        ],
+        "dueDate": null,
+        "subtasks": [],
+        "order": 0,
+        "deletedAt": "2026-02-11T05:34:09.490Z",
+        "createdAt": "2026-02-11T05:33:53.209Z",
+        "updatedAt": "2026-02-11T05:34:09.490Z",
+        "completedAt": "2026-02-11T05:34:00.842Z"
+      }
+    ],
+    "settings": {
+      "theme": "light",
+      "language": "zh-CN",
+      "window": {
+        "alwaysOnTop": false,
+        "minimizeToTray": true,
+        "startMinimized": false
+      },
+      "notifications": {
+        "enabled": true,
+        "sound": true,
+        "beforeDueMinutes": 15,
+        "dailyPlanTime": "08:00",
+        "dailyReviewTime": "21:00"
+      },
+      "display": {
+        "showCompleted": false,
+        "sortBy": "dueDate",
+        "sortOrder": "asc"
+      },
+      "backup": {
+        "autoBackup": true,
+        "maxBackups": 30
+      }
+    }
+  }
+}

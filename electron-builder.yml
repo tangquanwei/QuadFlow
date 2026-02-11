@@ -1,0 +1,38 @@
+appId: com.quanwei.quadflow
+productName: QuadFlow
+copyright: Copyright © 2026 Quanwei
+
+directories:
+  output: dist
+  buildResources: resources
+
+files:
+  - out/**/*
+  - "!node_modules"
+
+extraResources:
+  - from: resources/icon.png
+    to: icon.png
+
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+  icon: resources/icon.ico
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: QuadFlow
+
+mac:
+  target: [dmg]
+  icon: resources/icon.icns
+  category: public.app-category.productivity
+
+linux:
+  target: [AppImage]
+  icon: resources/icon.png
+  category: Utility
